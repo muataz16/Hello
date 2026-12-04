@@ -52,6 +52,7 @@ This repository is a working toolkit for AI engineers. It provides a large colle
 - AutoCAD redraw and DWG workflows
 - SolidWorks CAD work
 - STEP CAD inspection
+- STEP/STP DFM, DFA, and DFX review
 - Drawing comparison, revision tracking, feature tolerance selection, and engineering deliverables
 
 ### Project and workflow support

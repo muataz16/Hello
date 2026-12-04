@@ -1,0 +1,67 @@
+name: Validate skills
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate skill packages
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          import sys
+
+          skill_creator = Path(".github/skills/skill-creator")
+          validator = skill_creator / "scripts/quick_validate.py"
+          changed = subprocess.run(
+              ["git", "diff", "--name-only", "HEAD^", "HEAD"],
+              capture_output=True,
+              text=True,
+          )
+          skill_dirs = {
+              str(Path(path).parent)
+              for path in changed.stdout.splitlines()
+              if path.startswith(".github/skills/")
+              and path.endswith("/SKILL.md")
+          }
+
+          if not skill_dirs:
+              skill_dirs = {".github/skills/dfx-step-review"}
+
+          failures = []
+
+          for skill_dir in sorted(skill_dirs):
+              result = subprocess.run(
+                  [sys.executable, str(validator), skill_dir],
+                  capture_output=True,
+                  text=True,
+              )
+              if result.returncode != 0:
+                  failures.append(
+                      f"{skill_dir}: {result.stdout or result.stderr}"
+                  )
+
+          if failures:
+              print("\n".join(failures))
+              raise SystemExit(1)
+
+          print("Validated all .github/skills SKILL.md packages.")
+          PY

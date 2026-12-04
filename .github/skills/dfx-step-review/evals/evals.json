@@ -1,0 +1,23 @@
+{
+  "skill_name": "dfx-step-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review this STEP housing for injection molding DFM and DFA. Identify wall, draft, rib, boss, undercut, fastener-access, and service concerns. The supplier criteria are not supplied.",
+      "expected_output": "An evidence-based DFM/DFA report that marks process criteria and supplier thresholds as not assessed rather than inventing defaults.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Create a CNC machining DFM report for this STEP bracket using its drawing, 5-axis machining capability, aluminum 6061-T6, and an unspecified GD&T source. List setup/access risks and distinguish observations from missing PMI requirements.",
+      "expected_output": "A report covering machining datums, setups, cutter/tool access, internal features, fixture access, and unresolved GD&T authority.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Perform a DFX review of this assembly STEP file for assembly labor, fastener replacement, inspection access, corrosion interfaces, and supplier standardization.",
+      "expected_output": "A lifecycle-oriented report with prioritized DFX findings and verification actions without claiming certification or unavailable test evidence.",
+      "files": []
+    }
+  ]
+}
