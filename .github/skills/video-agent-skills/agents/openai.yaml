@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Agent Skills"
+  short_description: "Describe, critique, and compare video renders"
+  default_prompt: "Use $video-agent-skills to compare my candidate render with its reference video scene by scene."

@@ -1,0 +1,8 @@
+{
+  "A": "/path/to/baseline.pdf",
+  "B": "/path/to/revision.pdf",
+  "artifact_A": "/exact/preprocessor/artifact/A",
+  "artifact_B": "/exact/preprocessor/artifact/B",
+  "start": "ISO-8601 UTC start timestamp",
+  "output": "/path/to/deliverables"
+}

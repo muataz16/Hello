@@ -1,0 +1,23 @@
+{
+  "skill_name": "drawing-feature-tolerance-selection",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a ballooned drawing with balloon 11 controlling 3.741 inches between two hole centers within the same flange. Which tolerance applies?",
+      "expected_output": "Verifies the controlled drawing and complete callout, treats tooling and category as unresolved until confirmed, applies the exact drawing interval and table, uses decimal arithmetic, and reports a clear HOLD or conditional status with traceability.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "My spreadsheet needs the final tolerance for balloon 9, but the process evidence for whether it is a same-operation or different-operation relationship is missing. Complete the report.",
+      "expected_output": "Does not infer manufacturing history or select the permissive category; records unresolved process evidence and returns HOLD or conditional language without fabricating approval.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "A nominal dimension is exactly at a DIM interval boundary, and the two adjacent rows have different tolerance values. The interval inclusivity is not stated. What should I do?",
+      "expected_output": "Refuses an unsupported lookup and sets the released result to HOLD, while identifying the need for approved interval semantics and preserving the explicit drawing control.",
+      "files": []
+    }
+  ]
+}

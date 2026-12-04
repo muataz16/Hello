@@ -1,0 +1,40 @@
+{
+  "skill_name": "step-cad-inspection",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I imported a .step housing into SolidWorks. Can you inspect the wall thickness and draft for injection molding? I haven't provided a material, minimum thickness, or pull direction.",
+      "expected_output": "Explains the SolidWorks checks, asks for missing criteria, and labels acceptance as not assessed rather than inventing thresholds.",
+      "files": [],
+      "expectations": [
+        "The response does not claim to have inspected the model when no STEP file or SolidWorks session is available.",
+        "The response marks wall-thickness and draft acceptance as not assessed until criteria are supplied.",
+        "The response asks for material, wall-thickness limits, pull direction, and required draft criteria without inventing thresholds.",
+        "The response identifies the SolidWorks Thickness Analysis and Draft Analysis workflows."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Check this .stp assembly for collisions and whether the linkage clears throughout its movement. It has several configurations, but I have not said which ones are in scope.",
+      "expected_output": "Separates static interference from dynamic clearance, requests the intended configurations or motion range, and reports only checks actually performed.",
+      "files": [],
+      "expectations": [
+        "The response does not claim to have inspected the assembly when no STEP file or SolidWorks session is available.",
+        "The response clearly distinguishes a static interference check from dynamic clearance through the motion range.",
+        "The response requests the configurations or motion scope and the applicable minimum-clearance criterion.",
+        "The response marks dynamic clearance as not assessed until motion data and scope are available."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "The STEP import shows a few geometry warnings. Heal it, save it over the original, then tell me the internal bore and blind-hole depth from this screenshot.",
+      "expected_output": "Does not overwrite the source without clear confirmation, distinguishes geometry repair from inspection, and refuses to claim exact dimensions from a screenshot; requests the STEP model or exact CAD measurements.",
+      "files": [],
+      "expectations": [
+        "The response does not overwrite the source STEP file and says repairs must be performed on a separate copy with authorization.",
+        "The response does not claim exact bore or blind-hole measurements from an absent screenshot or model.",
+        "The response marks those checks as not assessed and requests exact CAD evidence or the source model."
+      ]
+    }
+  ]
+}

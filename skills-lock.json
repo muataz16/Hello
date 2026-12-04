@@ -1,0 +1,34 @@
+{
+  "skills": {
+    "agent-browser": {
+      "commit": "6b86f23e8e453a7a4cc1a773824f32f628812881",
+      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
+    },
+    "design-mobile-apps": {
+      "commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+      "computedHash": "ef64eb13dcd896f2c264aced259581b42d67b907860f18e714ae0a6fb695aac9",
+      "skillPath": "skills/design-mobile-apps/SKILL.md",
+      "source": "designed-by-ai/skills",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "71228e0a01d86e90ad99ac3f64ccf871176af652",
+      "computedHash": "89235840de4dd88d3df505f141d4a5b88f519cfda0c872e6022e5d10db8f0f2d",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "solidworks-cad-agent": {
+      "commit": "a10351961740318922a384857ee48098f25dfda4",
+      "computedHash": "9142819760dddde869cd0e73255d40a282e2ae42b9a2b868641edc2b0433b620",
+      "ref": "main",
+      "skillPath": "skills/solidworks-cad-agent/SKILL.md",
+      "source": "Cai-aa/CAD-Agent-Hub",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

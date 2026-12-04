@@ -1,0 +1,23 @@
+{
+  "skill_name": "distributed-computing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have a 300 GB tabular ETL pipeline in Python that no longer fits on one machine. Compare Spark and Dask for our batch workload and sketch a migration and benchmark plan.",
+      "expected_output": "Clarifies environment and workload details, compares appropriate tradeoffs without presenting one tool as universally best, and includes data partitioning, shuffle/memory concerns, correctness checks, staged rollout, and fair scaling benchmarks.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "A Ray job retries failed tasks, but some tasks charge a payment API before failing. How do I make the distributed workflow safe?",
+      "expected_output": "Recognizes retry-induced duplicate side effects, recommends idempotency keys or transactional/outbox-style safeguards appropriate to the system, and addresses bounded retries, failure visibility, and tests without assuming exactly-once behavior.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our Spark job is slower after adding more executors. Help diagnose it and tell me what measurements to collect.",
+      "expected_output": "Investigates bottlenecks such as skew, shuffle, partition sizing, data locality, driver collection, and resource contention; recommends inspecting plans and metrics and comparing end-to-end performance and cost at multiple worker counts.",
+      "files": []
+    }
+  ]
+}

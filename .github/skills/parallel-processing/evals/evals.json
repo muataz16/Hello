@@ -1,0 +1,23 @@
+{
+  "skill_name": "parallel-processing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "This Python script spends most of its time doing pure-Python CPU work for each of 80,000 independent records. It runs on Windows and takes 9 minutes. Recommend and implement a safe parallel approach, including how to verify it is faster.",
+      "expected_output": "Inspects the project context before changing code, considers process-based execution and Windows process-start/pickling constraints, bounds workers, tests result equivalence and edge cases, and proposes or reports a representative benchmark against the serial baseline.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "My PyTorch GPU job is slower than the CPU version on batches of 16 small images. How should I investigate and improve it?",
+      "expected_output": "Investigates measurement methodology, batching, data loading, host-device transfers, kernel launch overhead, and device utilization; avoids assuming the GPU must be faster and suggests a fair, repeatable comparison.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I have a threaded Python web crawler doing lots of network requests. Should I replace it with multiprocessing to make it parallel?",
+      "expected_output": "Distinguishes I/O-bound concurrency from CPU-bound parallelism, does not recommend processes by default, and addresses bounded concurrency, rate limits, error handling, and measurement.",
+      "files": []
+    }
+  ]
+}
