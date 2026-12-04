@@ -1,2 +1,83 @@
-# Hello
-Just test
+# AI Engineering Skills Toolkit
+
+This repository is a working toolkit for AI engineers. It provides a large collection of reusable agent skills, reference knowledge, scripts, templates, evaluations, and assets under [`.github/skills/`](.github/skills/). These skills help AI assistants complete specialized software, data, security, cloud, document, design, media, and engineering tasks consistently.
+
+## What is included
+
+### AI, agents, and data
+
+- AI agent and application development
+- Microsoft Foundry resources, agents, models, evaluation, deployment, and fine-tuning
+- Azure Machine Learning, LLM APIs, prompt engineering, MCP servers, context management, and RAG-oriented knowledge bases
+- Machine learning, data science, data engineering, ETL/ELT, streaming, distributed computing, and modern data platforms
+- Structured decision making, evaluation matrices, and multi-perspective LLM analysis
+
+### Software engineering
+
+- Code generation and editing
+- Frontend, React, Next.js, mobile, and web application development
+- Web and application testing
+- Browser automation and web interaction
+- API, MCP, and integration development
+- GitHub workflow, deployment, Vercel, and Supabase guidance
+- Architecture, diagrams, graph-based code understanding, and technical documentation
+
+### Security
+
+- Application, API, web, and source-code security reviews
+- OWASP Top 10 testing
+- Penetration testing and exploit validation with Strix
+- Vulnerability remediation and CI/CD security scanning
+
+### Documents and office deliverables
+
+- Word (`.docx`) document creation and editing
+- Excel (`.xlsx`) workbooks and data analysis
+- PowerPoint (`.pptx`) presentations
+- PDF processing and interactive layered drawing comparisons
+- Technical reports, proposals, memos, briefs, and internal communications
+
+### Design, media, and content
+
+- Frontend and visual design
+- Brand guidelines and brand asset generation
+- Canvas and algorithmic art
+- Image and video generation
+- Short-form video editing, scripts, subtitles, B-roll, sound effects, and publishing workflows
+- Social media audits and content analysis
+- Slack GIF creation
+
+### CAD and engineering drawing
+
+- AutoCAD redraw and DWG workflows
+- SolidWorks CAD work
+- STEP CAD inspection
+- Drawing comparison, revision tracking, feature tolerance selection, and engineering deliverables
+
+### Project and workflow support
+
+- Research and documentation lookup
+- Knowledge extraction and searchable knowledge-base creation
+- Project planning and handoff automation
+- Skill creation and evaluation
+- Web artifact creation
+- Decision briefs and executive-ready recommendations
+
+## Repository structure
+
+- [`.github/skills/`](.github/skills/) - Installed skill packages, each commonly containing `SKILL.md`, scripts, references, templates, examples, tests, and assets.
+- [`skills-lock.json`](skills-lock.json) - Records selected skill sources, source commits or references, skill paths, and computed package hashes.
+
+Each skill has its own instructions and supporting material. Start with its `SKILL.md` to understand when to use it and which scripts or references it provides.
+
+## How to use the toolkit
+
+1. Identify the task category and the relevant skill directory.
+2. Read that skill's `SKILL.md`.
+3. Follow its prerequisites before running any included scripts.
+4. Reuse its references and templates for consistent outputs.
+5. Run the skill's tests or validation scripts when they are available.
+
+## Maintenance
+
+Skill packages can include executables, scripts, templates, dependencies, and third-party assets. Review the `SKILL.md`, license, and scripts in a skill before running it, especially when a task changes dependencies or accesses credentials, networks, or external services.
