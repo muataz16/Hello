@@ -1,0 +1,17 @@
+{
+  "skill_name": "global-ai-automation-org",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We want an AI visual inspection pilot on a production line that should eventually trigger a rework workflow. Help organize the work across our AI Org roles and identify the gates before launch.",
+      "expected_output": "Assigns an accountable owner and cross-role contributors; separates vision, platform, workflow, and leadership responsibilities; includes data/OT/safety/security review, evaluation, human approval, rollback, and measurable value.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our executive team has a long list of AI ideas. Propose a practical intake and prioritization approach for the Global AI & Automation portfolio.",
+      "expected_output": "Defines outcome-led intake, baseline and value hypothesis, feasibility/data/risk checks, ownership, decision criteria, and a review cadence without assuming unprovided corporate thresholds.",
+      "files": []
+    }
+  ]
+}

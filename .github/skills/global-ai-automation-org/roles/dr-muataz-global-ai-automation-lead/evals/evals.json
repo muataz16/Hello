@@ -1,0 +1,17 @@
+{
+  "skill_name": "global-ai-automation-lead",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Draft a decision brief for an executive sponsor choosing which of three proposed AI pilots to fund. We have not provided the risk appetite or financial hurdle rate.",
+      "expected_output": "Uses transparent criteria and distinguishes unknown thresholds from facts; requests or flags decisions needed, compares options, and recommends evidence gates without fabricating policy or ROI.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Create a governance and scale-up checklist for a successful AI pilot moving toward enterprise deployment.",
+      "expected_output": "Covers accountable ownership, architecture, approved data, risk reviews, evaluation, human oversight, security, operations, cost/value, change management, rollback, and retirement.",
+      "files": []
+    }
+  ]
+}

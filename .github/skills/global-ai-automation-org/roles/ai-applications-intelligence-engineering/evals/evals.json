@@ -1,0 +1,17 @@
+{
+  "skill_name": "ai-applications-intelligence-engineering",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a RAG assistant for internal procedures. Some users can access restricted documents that others cannot. Propose the architecture and evaluation plan.",
+      "expected_output": "Enforces user authorization at retrieval time, identifies source freshness and citations, tests access isolation and answer quality, logs safely, and defines fallback and ownership.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "An AI extracts supplier names, totals, and dates from scanned invoices. What should happen when the image is blurry or totals do not reconcile?",
+      "expected_output": "Uses schema and business-rule validation, evidence traceability, uncertainty handling, human exception review, no fabricated values, and evaluation on representative scans.",
+      "files": []
+    }
+  ]
+}

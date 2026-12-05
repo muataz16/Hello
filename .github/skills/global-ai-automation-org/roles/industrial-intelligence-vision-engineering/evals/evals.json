@@ -1,0 +1,17 @@
+{
+  "skill_name": "industrial-intelligence-vision-engineering",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan a camera-based defect detection pilot on a factory line. The team has a small set of labeled images but no agreed false-accept limit or permission to write to the PLC.",
+      "expected_output": "Flags missing acceptance criteria and data limitations, recommends representative data and human-reviewed shadow/advisory testing, includes OT authorization and explicitly avoids PLC writes.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We want to collect machine vibration data from a site network and run anomaly detection at the edge. Outline a safe discovery and rollout.",
+      "expected_output": "Starts with asset/site-owner authorization and read-only discovery, checks approved protocols/network zones, signal units and timing, edge constraints, evaluation, monitoring, rollback, and manual fallback.",
+      "files": []
+    }
+  ]
+}

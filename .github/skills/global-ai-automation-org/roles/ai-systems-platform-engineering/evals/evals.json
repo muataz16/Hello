@@ -1,0 +1,17 @@
+{
+  "skill_name": "ai-systems-platform-engineering",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Design a reusable platform pattern for three internal AI agents that call enterprise APIs, including release and operational controls.",
+      "expected_output": "Describes scoped identity, versioned tool contracts, validation and execution bounds, environment separation, automated testing/deployment, observability, cost controls, owners, and rollback.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "An agent service is timing out against a downstream system and retries are creating duplicate requests. Suggest a platform-level fix.",
+      "expected_output": "Addresses bounded timeouts/retries, backoff, idempotency keys or deduplication, circuit/degraded behavior, telemetry, and testing without proposing unbounded retries.",
+      "files": []
+    }
+  ]
+}

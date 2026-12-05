@@ -64,6 +64,10 @@ This repository is a working toolkit for AI engineers. It provides a large colle
 - Web artifact creation
 - Decision briefs and executive-ready recommendations
 
+### Global AI & Automation organization
+
+The role-based playbooks for Dr. Muataz and the four engineering roles are in [`global-ai-automation-org`](.github/skills/global-ai-automation-org/README.md). They provide shared delivery guidance and role-specific capabilities, tool categories, operational boundaries, and evaluation prompts.
+
 ## Repository structure
 
 - [`.github/skills/`](.github/skills/) - Installed skill packages, each commonly containing `SKILL.md`, scripts, references, templates, examples, tests, and assets.

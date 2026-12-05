@@ -1,0 +1,17 @@
+{
+  "skill_name": "workflow-process-automation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Automate invoice intake: an AI extracts fields, checks them against an ERP, and routes mismatches for approval. Design the workflow and failure handling.",
+      "expected_output": "Defines process owner, schema/data validation, authorization, approval for mismatches, idempotency, bounded retries, exception queue, audit trail, manual recovery, and baseline measures.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "A workflow occasionally sends the same customer notification twice when a webhook is retried. How should we redesign and test it?",
+      "expected_output": "Uses event identity/deduplication or idempotency, bounded retries, state-aware delivery, audit/monitoring, and tests duplicate, delayed, and partial-failure events.",
+      "files": []
+    }
+  ]
+}
