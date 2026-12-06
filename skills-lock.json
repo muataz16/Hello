@@ -14,6 +14,13 @@
       "source": "designed-by-ai/skills",
       "sourceType": "github"
     },
+    "find-skills": {
+      "commit": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
     "hyperframes-cli": {
       "commit": "71228e0a01d86e90ad99ac3f64ccf871176af652",
       "computedHash": "89235840de4dd88d3df505f141d4a5b88f519cfda0c872e6022e5d10db8f0f2d",
