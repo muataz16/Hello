@@ -12,6 +12,12 @@
       "prompt": "An agent service is timing out against a downstream system and retries are creating duplicate requests. Suggest a platform-level fix.",
       "expected_output": "Addresses bounded timeouts/retries, backoff, idempotency keys or deduplication, circuit/degraded behavior, telemetry, and testing without proposing unbounded retries.",
       "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Present the production readiness design for an agent runtime that will serve several enterprise applications.",
+      "expected_output": "Includes environment separation, workload identities, least-privilege tools, versioned deployment, SLOs, observability, cost controls, load/failure tests, backup and disaster recovery, rollback, runbooks, and owner/cross-coverage.",
+      "files": []
     }
   ]
 }

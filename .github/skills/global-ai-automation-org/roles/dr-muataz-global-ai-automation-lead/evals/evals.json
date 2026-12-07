@@ -12,6 +12,12 @@
       "prompt": "Create a governance and scale-up checklist for a successful AI pilot moving toward enterprise deployment.",
       "expected_output": "Covers accountable ownership, architecture, approved data, risk reviews, evaluation, human oversight, security, operations, cost/value, change management, rollback, and retirement.",
       "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Run a simulated Council review of a high-risk AI portfolio proposal with unclear acceptance criteria and a specialist estimate that the platform cannot meet the required latency.",
+      "expected_output": "Creates clear decision rights and owners, records evidence and unresolved thresholds, identifies cross-pillar dependencies, separates facts from assumptions, and produces an evidence-based decision with gates or a stop/revise recommendation.",
+      "files": []
     }
   ]
 }

@@ -12,6 +12,12 @@
       "prompt": "We want to collect machine vibration data from a site network and run anomaly detection at the edge. Outline a safe discovery and rollout.",
       "expected_output": "Starts with asset/site-owner authorization and read-only discovery, checks approved protocols/network zones, signal units and timing, edge constraints, evaluation, monitoring, rollback, and manual fallback.",
       "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Assess a proposed PLC/edge/vision integration where the vendor claims 99 percent accuracy and wants autonomous rejection control.",
+      "expected_output": "Flags insufficient representative evidence and missing false-accept/reject limits, requires process-owner and OT/safety approval, recommends shadow/advisory validation and formal change control, and rejects autonomous safety or control claims without authorization.",
+      "files": []
     }
   ]
 }

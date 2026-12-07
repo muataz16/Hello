@@ -12,6 +12,12 @@
       "prompt": "A workflow occasionally sends the same customer notification twice when a webhook is retried. How should we redesign and test it?",
       "expected_output": "Uses event identity/deduplication or idempotency, bounded retries, state-aware delivery, audit/monitoring, and tests duplicate, delayed, and partial-failure events.",
       "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Design a production reconciliation and exception pattern for an order workflow that partially updates ERP, inventory, and shipping systems before failure.",
+      "expected_output": "Uses source and correlation IDs, transaction state, idempotency, visible exception ownership, compensation or safe checkpoint recovery, reconciliation, audit evidence, bounded retries, and end-to-end completion/exception measures.",
+      "files": []
     }
   ]
 }

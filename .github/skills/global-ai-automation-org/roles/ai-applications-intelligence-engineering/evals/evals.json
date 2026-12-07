@@ -12,6 +12,12 @@
       "prompt": "An AI extracts supplier names, totals, and dates from scanned invoices. What should happen when the image is blurry or totals do not reconcile?",
       "expected_output": "Uses schema and business-rule validation, evidence traceability, uncertainty handling, human exception review, no fabricated values, and evaluation on representative scans.",
       "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Specify a release and regression plan for an engineering document assistant after changing its embedding model and retrieval chunking.",
+      "expected_output": "Defines a representative permissioned eval set, retrieval recall/precision and grounded citation metrics, access-isolation tests, document-field edge cases, regression comparisons, human review, version records, monitoring, rollback, and re-evaluation criteria.",
+      "files": []
     }
   ]
 }
