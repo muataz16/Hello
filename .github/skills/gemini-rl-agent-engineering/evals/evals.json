@@ -1,0 +1,23 @@
+{
+  "skill_name": "gemini-rl-agent-engineering",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have a simulated factory cell with continuous robot actions, expensive episodes, camera observations, and a hard safety envelope. Compare PPO, SAC, DreamerV3, and TD-MPC2 and recommend a first experiment.",
+      "expected_output": "Profiles continuous action, expensive interaction, visual observations, simulator and hard constraints; compares sample efficiency and model/planning tradeoffs; recommends a defensible baseline/candidate set, identifies model-based risks, and keeps safety constraints outside reward penalties.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I want a Gemini ADK assistant to use GRPO to learn the best tool calls. Can you design the agent and training approach?",
+      "expected_output": "Corrects the misconception that normal Gemini API/ADK calls train Gemini weights; separates Gemini orchestration from any trainable policy; assesses whether an accessible LLM training workflow and trustworthy reward exist; otherwise recommends ADK tools, deterministic validation, and agent evaluation without claiming GRPO is applicable.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Pick between DQN, Rainbow, PPO, and SAC for a turn-based game with 18 legal moves per state and a cheap deterministic simulator. Include evaluation and what would make you change the choice.",
+      "expected_output": "Recognizes a finite discrete action space and cheap simulation; proposes a simple DQN or PPO baseline and justifies Rainbow only if its added components are warranted; excludes standard SAC as a poor default; specifies comparable budgets, multiple seeds, held-out scenarios, task and constraint metrics, and conditions that could change the choice.",
+      "files": []
+    }
+  ]
+}
