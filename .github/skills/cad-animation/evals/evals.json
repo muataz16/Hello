@@ -1,0 +1,41 @@
+{
+  "skill_name": "cad-animation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a polished 45-second 16:9 product animation from the STEP assembly in my project folder. Show a clean hero reveal, an exploded view, then reassemble and end on the full product. Deliver an MP4 and the editable scene.",
+      "expected_output": "Inspects the provided asset and available tools, preserves the source and assembly structure, plans a 45-second timeline, and delivers or accurately reports blockers for an MP4 and editable scene.",
+      "files": [],
+      "expectations": [
+        "Keeps the STEP source unchanged and verifies the import/conversion route instead of assuming direct renderer support.",
+        "Sets the timeline and final video duration to 45 seconds.",
+        "Uses assembly-aware component structure for the exploded and reassembly shots, or reports why this cannot be done.",
+        "Does not claim to have rendered files that were not actually created."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I only have a .easm file and want a 20-second animation showing the machine operating. Please make it cinematic.",
+      "expected_output": "Checks whether an authorized eDrawings/SolidWorks export path is available, explains EASM compatibility limits if not, and does not fabricate operational motion.",
+      "files": [],
+      "expectations": [
+        "Treats EASM as proprietary and does not promise universal direct import.",
+        "Requests a supported export or names the installed authorized conversion route if one is available.",
+        "Does not invent mechanism motion without supplied or verified motion data.",
+        "Keeps the requested duration at 20 seconds if the render can proceed."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Animate this product drawing for about three minutes and show the hidden internal components moving. I only have a front-view PDF, no 3D model or internal views.",
+      "expected_output": "Explains the 120-second maximum, asks for adequate model/views and motion evidence, and avoids inventing hidden geometry or functional behavior.",
+      "files": [],
+      "expectations": [
+        "States that this skill supports durations only up to 120 seconds and asks whether to make a 120-second version or a shorter one.",
+        "Does not claim the front-view drawing is sufficient to reconstruct hidden 3D geometry.",
+        "Does not animate unseen internal components or unverified motion as factual.",
+        "Provides a concrete minimal next step such as requesting a 3D CAD file or dimensioned multi-view drawing."
+      ]
+    }
+  ]
+}

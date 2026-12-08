@@ -1,0 +1,4 @@
+interface:
+  display_name: "CAD Animation"
+  short_description: "Create polished animations from CAD models"
+  default_prompt: "Use $cad-animation to create a polished animation from my CAD model and description."
