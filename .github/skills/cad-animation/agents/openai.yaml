@@ -1,4 +1,4 @@
 interface:
   display_name: "CAD Animation"
-  short_description: "Create polished animations from CAD models"
-  default_prompt: "Use $cad-animation to create a polished animation from my CAD model and description."
+  short_description: "Read EASM assemblies and animate CAD models"
+  default_prompt: "Use $cad-animation to inspect an EASM assembly or create an animation from my CAD model and description."

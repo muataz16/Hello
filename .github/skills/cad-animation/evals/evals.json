@@ -36,6 +36,29 @@
         "Does not animate unseen internal components or unverified motion as factual.",
         "Provides a concrete minimal next step such as requesting a 3D CAD file or dimensioned multi-view drawing."
       ]
+    },
+    {
+      "id": 4,
+      "prompt": "Please read this EASM assembly and tell me what the main components are, how they fit together, and whether you can find the dimensions of the central shaft.",
+      "expected_output": "Opens the EASM in an available compatible viewer, describes only observed components/relationships, and reports whether a permitted, exact shaft measurement is available.",
+      "files": [],
+      "expectations": [
+        "Does not claim to have opened or inspected an EASM unless the file and compatible viewer are actually accessible.",
+        "Uses a compatible eDrawings/SolidWorks viewer rather than assuming a generic renderer or text parser can read EASM.",
+        "Distinguishes visible observations from inferences and does not invent components or assembly relationships.",
+        "Reports the shaft dimension only if the viewer exposes a permitted, reproducible measurement with units; otherwise states the limitation and asks for a suitable source."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "The EASM opens in the viewer but the component tree is blank and the measure tool is disabled. Can you tell me the part names and bore size from the model anyway?",
+      "expected_output": "Explains that unavailable names and measurements cannot be recovered from visual appearance alone and asks for an authorized native/neutral CAD export or other authoritative evidence.",
+      "files": [],
+      "expectations": [
+        "Does not fabricate component names or a bore measurement when the viewer does not expose them.",
+        "Explains that a published EASM can restrict tree or measurement access.",
+        "Requests a suitable authorized native/neutral CAD export or an authoritative drawing for the unavailable details."
+      ]
     }
   ]
 }
