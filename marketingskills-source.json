@@ -1,0 +1,17 @@
+{
+  "name": "marketingskills",
+  "source": "coreyhaines31/marketingskills",
+  "sourceUrl": "https://github.com/coreyhaines31/marketingskills",
+  "version": "2.14.53",
+  "license": "MIT",
+  "archiveSha256": "1BEECA2AFBC03F770023E46DD106988AC0679FD9AF25F744B0980BFB3DA9C9C8",
+  "skillCount": 53,
+  "evalCount": 494,
+  "skillPath": ".github/skills/",
+  "support": {
+    "clis": "tools/",
+    "scripts": "scripts/",
+    "tests": "tests/",
+    "partners": "partners.json"
+  }
+}

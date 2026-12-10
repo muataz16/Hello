@@ -1,0 +1,4 @@
+.env
+.env.*
+.env.marketing
+.env.marketing.*

@@ -47,6 +47,17 @@ This repository is a working toolkit for AI engineers. It provides a large colle
 - Social media audits and content analysis
 - Slack GIF creation
 
+### Marketing
+
+- Conversion research and optimization, landing pages, signup flows, popups, paywalls, and onboarding
+- Copywriting, copy editing, cold email, SMS, email sequences, social content, and advertising creative
+- SEO, AI search visibility, schema, site architecture, programmatic SEO, app store optimization, and link building
+- Analytics, attribution, conversion tracking, A/B testing, pricing, offers, and revenue operations
+- Product marketing, customer research, competitor profiling, launch planning, lead magnets, referrals, and community growth
+- Marketing planning, growth loops, paid ads, public relations, events, influencer programs, and sales enablement
+
+The 53 marketing skill packages included here come from the MIT-licensed [Marketing Skills](https://github.com/coreyhaines31/marketingskills) collection. Their instructions and supporting references are stored under [`.github/skills/`](.github/skills/), with provider CLIs and setup documentation under [`tools/`](tools/), packaging and synchronization scripts under [`scripts/`](scripts/), and regression tests under [`tests/`](tests/).
+
 ### CAD and engineering drawing
 
 - AutoCAD redraw and DWG workflows
