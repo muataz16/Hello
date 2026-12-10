@@ -91,8 +91,18 @@ The role-based playbooks for Dr. Muataz and the four engineering roles are in [`
 
 - [`.github/skills/`](.github/skills/) - Installed skill packages, each commonly containing `SKILL.md`, scripts, references, templates, examples, tests, and assets.
 - [`skills-lock.json`](skills-lock.json) - Records selected skill sources, source commits or references, skill paths, and computed package hashes.
+- [`projects/`](projects/) - Independent imported source trees, kept separate from the skills toolkit:
+  - [REA](projects/rea/README.md)
+  - [freeCodeCamp](projects/freeCodeCamp/README.md)
+  - [OpenClaw](projects/openclaw/README.md)
+  - [Ollama](projects/ollama/README.md)
+  - [New API](projects/new-api/README.md)
+  - [System Design Primer](projects/system-design-primer/README.md)
+  - [Xray-core](projects/Xray-core/README.md)
+- [`tools/`](tools/), [`scripts/`](scripts/), and [`tests/`](tests/) - toolkit support utilities, packaging workflows, and regression tests.
+- [`awesome/`](awesome/), [`build-your-own-x/`](build-your-own-x/), and [`public-apis/`](public-apis/) - Git submodules declared in [`.gitmodules`](.gitmodules).
 
-Each skill has its own instructions and supporting material. Start with its `SKILL.md` to understand when to use it and which scripts or references it provides.
+Each skill has its own instructions and supporting material. Start with its `SKILL.md` to understand when to use it and which scripts or references it provides. Each imported project retains its own license, dependency manifests, and build instructions; these projects are not dependencies of the skills toolkit.
 
 ## How to use the toolkit
 
