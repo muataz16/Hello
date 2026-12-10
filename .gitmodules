@@ -4,3 +4,6 @@
 [submodule "build-your-own-x"]
 	path = build-your-own-x
 	url = https://github.com/codecrafters-io/build-your-own-x.git
+[submodule "public-apis"]
+	path = public-apis
+	url = https://github.com/public-apis/public-apis.git
