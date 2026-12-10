@@ -1,0 +1,6 @@
+[submodule "awesome"]
+	path = awesome
+	url = https://github.com/sindresorhus/awesome.git
+[submodule "build-your-own-x"]
+	path = build-your-own-x
+	url = https://github.com/codecrafters-io/build-your-own-x.git
