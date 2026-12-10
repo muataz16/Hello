@@ -1,0 +1,19 @@
+{
+  "name": "ECC",
+  "source": "affaan-m/ECC",
+  "sourceUrl": "https://github.com/affaan-m/ECC",
+  "version": "2.2.3",
+  "license": "MIT",
+  "archiveSha256": "E645365300F68ED49E07A49196E2E1A5AEC4073F4015BB88D6A7A183B40DD656",
+  "profile": "developer",
+  "skillCount": 138,
+  "skillPath": ".github/skills/",
+  "excludedFromLeanPackage": [
+    "translations",
+    "harness mirrors",
+    "docker fixtures",
+    "CI examples",
+    "business and media specialist profiles",
+    "automatic hook runtime"
+  ]
+}

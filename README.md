@@ -58,6 +58,14 @@ This repository is a working toolkit for AI engineers. It provides a large colle
 
 The 53 marketing skill packages included here come from the MIT-licensed [Marketing Skills](https://github.com/coreyhaines31/marketingskills) collection. Their instructions and supporting references are stored under [`.github/skills/`](.github/skills/), with provider CLIs and setup documentation under [`tools/`](tools/), packaging and synchronization scripts under [`scripts/`](scripts/), and regression tests under [`tests/`](tests/).
 
+### ECC engineering workflows
+
+- ECC developer-profile workflows for planning, TDD, verification, code review, debugging, memory, and context optimization
+- Framework and language patterns for React, Vue, Angular, Django, FastAPI, Java, Go, Rust, Kotlin, Swift, PHP, .NET, and other stacks
+- Database, API, MCP, browser QA, end-to-end testing, architecture, orchestration, and engineering quality workflows
+
+This repository includes the 138-skill ECC `developer` profile rather than the complete 328-skill package. This keeps the catalog broad and practical while avoiding low-use domains, translated copies, harness mirrors, and the optional hook runtime.
+
 ### CAD and engineering drawing
 
 - AutoCAD redraw and DWG workflows
